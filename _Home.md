@@ -1,3 +1,5 @@
+# Объяснение Lem_in
+
 1. [Введение](https://github.com/sergeresko/Lem_in-explanation/wiki/Введение)
 1. [Оптимальное распределение муравьёв по путям](https://github.com/sergeresko/Lem_in-explanation/wiki/Оптимальное-распределение-муравьёв-по-путям)
 1. [Ссылки на алгоритм Бхандари](https://github.com/sergeresko/Lem_in-explanation/wiki/Ссылки-на-алгоритм-Бхандари)
